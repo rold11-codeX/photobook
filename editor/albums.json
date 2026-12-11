@@ -1,0 +1,84 @@
+{
+  "albums": [
+    {
+      "id": "barcelona",
+      "title": "Barcelona",
+      "manifest": "albums/barcelona/manifest.json",
+      "photoCount": 23,
+      "pageCount": 12,
+      "coverFile": "albums/barcelona/images/p001.jpg"
+    },
+    {
+      "id": "belgium",
+      "title": "Belgium",
+      "manifest": "albums/belgium/manifest.json",
+      "photoCount": 25,
+      "pageCount": 13,
+      "coverFile": "albums/belgium/images/p011.jpg"
+    },
+    {
+      "id": "espana",
+      "title": "España",
+      "manifest": "albums/espana/manifest.json",
+      "photoCount": 171,
+      "pageCount": 36,
+      "coverFile": "albums/espana/images/p001.jpg"
+    },
+    {
+      "id": "francia",
+      "title": "Francia",
+      "manifest": "albums/francia/manifest.json",
+      "photoCount": 117,
+      "pageCount": 36,
+      "coverFile": "albums/francia/images/p011.jpg"
+    },
+    {
+      "id": "italia",
+      "title": "Italia",
+      "manifest": "albums/italia/manifest.json",
+      "photoCount": 200,
+      "pageCount": 36,
+      "coverFile": "albums/italia/images/p093.jpg"
+    },
+    {
+      "id": "miami",
+      "title": "Miami",
+      "manifest": "albums/miami/manifest.json",
+      "photoCount": 65,
+      "pageCount": 30,
+      "coverFile": "albums/miami/images/p053.jpg"
+    },
+    {
+      "id": "netherlands",
+      "title": "Netherlands",
+      "manifest": "albums/netherlands/manifest.json",
+      "photoCount": 73,
+      "pageCount": 33,
+      "coverFile": "albums/netherlands/images/p018.jpg"
+    },
+    {
+      "id": "panama",
+      "title": "Panama",
+      "manifest": "albums/panama/manifest.json",
+      "photoCount": 186,
+      "pageCount": 36,
+      "coverFile": "albums/panama/images/p087.jpg"
+    },
+    {
+      "id": "punta-cana",
+      "title": "Punta Cana",
+      "manifest": "albums/punta-cana/manifest.json",
+      "photoCount": 173,
+      "pageCount": 28,
+      "coverFile": "albums/punta-cana/images/p152.jpg"
+    },
+    {
+      "id": "suiza",
+      "title": "Suiza",
+      "manifest": "albums/suiza/manifest.json",
+      "photoCount": 200,
+      "pageCount": 36,
+      "coverFile": "albums/suiza/images/p054.jpg"
+    }
+  ]
+}

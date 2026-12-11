@@ -1,0 +1,237 @@
+{
+  "id": "barcelona",
+  "title": "Barcelona",
+  "format": "20x30-horizontal",
+  "widthMm": 300,
+  "heightMm": 200,
+  "photos": [
+    {
+      "id": "p000",
+      "file": "albums/barcelona/images/p000.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p001",
+      "file": "albums/barcelona/images/p001.jpg",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "id": "p002",
+      "file": "albums/barcelona/images/p002.jpg",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "id": "p003",
+      "file": "albums/barcelona/images/p003.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p004",
+      "file": "albums/barcelona/images/p004.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p005",
+      "file": "albums/barcelona/images/p005.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p006",
+      "file": "albums/barcelona/images/p006.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p007",
+      "file": "albums/barcelona/images/p007.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p008",
+      "file": "albums/barcelona/images/p008.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p009",
+      "file": "albums/barcelona/images/p009.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p010",
+      "file": "albums/barcelona/images/p010.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p011",
+      "file": "albums/barcelona/images/p011.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p012",
+      "file": "albums/barcelona/images/p012.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p013",
+      "file": "albums/barcelona/images/p013.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p014",
+      "file": "albums/barcelona/images/p014.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p015",
+      "file": "albums/barcelona/images/p015.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p016",
+      "file": "albums/barcelona/images/p016.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p017",
+      "file": "albums/barcelona/images/p017.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p018",
+      "file": "albums/barcelona/images/p018.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p019",
+      "file": "albums/barcelona/images/p019.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p020",
+      "file": "albums/barcelona/images/p020.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p021",
+      "file": "albums/barcelona/images/p021.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p022",
+      "file": "albums/barcelona/images/p022.jpg",
+      "w": 360,
+      "h": 480
+    }
+  ],
+  "cover": {
+    "title": "Barcelona",
+    "subtitle": "",
+    "source": "album",
+    "photoId": "p001",
+    "eyebrow": "VIAJE"
+  },
+  "back": {
+    "title": "Barcelona",
+    "subtitle": "",
+    "source": "none",
+    "photoId": ""
+  },
+  "pages": [
+    {
+      "type": "single",
+      "photos": [
+        "p000"
+      ]
+    },
+    {
+      "type": "diptych",
+      "photos": [
+        "p001",
+        "p002"
+      ]
+    },
+    {
+      "type": "mag_left",
+      "photos": [
+        "p003",
+        "p004",
+        "p005"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p006"
+      ]
+    },
+    {
+      "type": "triptych",
+      "photos": [
+        "p007",
+        "p008",
+        "p009"
+      ]
+    },
+    {
+      "type": "duo_right",
+      "photos": [
+        "p010",
+        "p011"
+      ]
+    },
+    {
+      "type": "pano_pair",
+      "photos": [
+        "p012",
+        "p013",
+        "p014"
+      ]
+    },
+    {
+      "type": "mag_right",
+      "photos": [
+        "p015",
+        "p016",
+        "p017"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p018"
+      ]
+    },
+    {
+      "type": "mosaic4",
+      "photos": [
+        "p019",
+        "p020",
+        "p021",
+        "p022"
+      ]
+    }
+  ],
+  "layoutVersion": 5,
+  "themeId": "tile"
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Álbumes de viaje</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@400;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=23" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar no-print" id="sidebar">
+      <div class="sidebar-head">
+        <strong>Álbumes</strong>
+        <span>Ciudades / carpetas</span>
+        <button type="button" id="btnNewAlbum" class="album-add">+ Álbum</button>
+      </div>
+      <nav id="albumList" class="album-list" aria-label="Índice de álbumes"></nav>
+    </aside>
+
+    <div class="workspace">
+      <header class="toolbar no-print">
+        <div class="brand">
+          <strong id="albumTitle">Álbum</strong>
+          <span>20×30 horizontal · autoguardado</span>
+        </div>
+        <div class="actions">
+          <button type="button" id="btnTheme">Plantilla</button>
+          <button type="button" id="btnAddPage">+ Página</button>
+          <button type="button" id="btnDeletePage">Borrar página</button>
+          <button type="button" id="btnAddPhotos">+ Fotos</button>
+          <button type="button" id="btnSwapMode">Intercambiar</button>
+          <button type="button" id="btnResetPage">Reset página</button>
+          <button type="button" id="btnResetAll">Reset álbum</button>
+          <button type="button" id="btnSave" class="primary">Guardar</button>
+          <button type="button" id="btnPrint" class="accent">Imprimir / PDF</button>
+        </div>
+      </header>
+
+      <div id="swapBanner" class="swap-banner no-print" hidden>
+        Modo intercambiar: tocá la primera foto y después la segunda.
+        <button type="button" id="btnCancelSwap">Cancelar</button>
+      </div>
+
+      <main id="book" class="book" aria-label="Álbum 20x30"></main>
+
+      <p class="hint no-print">
+        <b>+ Álbum</b> crea un viaje nuevo · <b>Plantilla</b> elige el estilo ·
+        <b>+ Fotos</b> suma al pool · portada con etiqueta, título y color.
+      </p>
+    </div>
+  </div>
+
+  <input id="fileImport" class="no-print" type="file" accept="image/*" hidden />
+  <input id="filePoolImport" class="no-print" type="file" accept="image/*" multiple hidden />
+
+  <div id="picker" class="picker no-print" hidden>
+    <div class="picker-panel" role="dialog" aria-modal="true" aria-label="Elegir foto">
+      <div class="picker-head">
+        <div>
+          <strong id="pickerTitle">Elegir foto</strong>
+          <span id="pickerSubtitle">Pasá el mouse para ampliar · clic para elegir</span>
+        </div>
+        <div class="picker-head-actions">
+          <button type="button" id="btnConfirmMulti" class="primary" hidden>Crear página</button>
+          <button type="button" id="btnClosePicker">Cerrar</button>
+        </div>
+      </div>
+      <div class="picker-body">
+        <div id="pickerGrid" class="picker-grid"></div>
+        <aside class="picker-aside">
+          <div>
+            <strong>Vista previa</strong>
+            <span id="pickerAsideHint">Así se ve la foto grande</span>
+          </div>
+          <div id="pickerAsideFrame" class="picker-aside-frame">
+            <div class="picker-aside-empty">Pasá el mouse sobre una foto</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <div id="composer" class="composer no-print" hidden>
+    <div class="composer-panel" role="dialog" aria-modal="true" aria-label="Nueva página">
+      <div class="composer-head">
+        <div>
+          <strong>Nueva página</strong>
+          <span>Elegí cómo se distribuyen las fotos</span>
+        </div>
+        <button type="button" id="btnCloseComposer">Cerrar</button>
+      </div>
+      <div id="composerLayouts" class="composer-layouts"></div>
+    </div>
+  </div>
+
+  <div id="themeGallery" class="composer no-print" hidden>
+    <div class="composer-panel theme-panel" role="dialog" aria-modal="true" aria-label="Plantillas de viaje">
+      <div class="composer-head">
+        <div>
+          <strong>Plantillas de viaje</strong>
+          <span>Scrapbooks de viaje, Papira y PicBee</span>
+        </div>
+        <button type="button" id="btnCloseTheme">Cerrar</button>
+      </div>
+      <div id="themeGrid" class="theme-grid"></div>
+    </div>
+  </div>
+
+  <div id="newAlbum" class="composer no-print" hidden>
+    <form id="newAlbumForm" class="composer-panel new-album-panel" role="dialog" aria-modal="true" aria-label="Nuevo álbum">
+      <div class="composer-head">
+        <div>
+          <strong>Nuevo álbum</strong>
+          <span>Un viaje nuevo. Las fotos quedan en este navegador.</span>
+        </div>
+        <button type="button" id="btnCloseNewAlbum">Cerrar</button>
+      </div>
+      <label class="new-album-field">
+        Ciudad / título
+        <input id="newAlbumTitle" type="text" name="title" required maxlength="60" placeholder="Lisboa" autocomplete="off" />
+      </label>
+      <label class="new-album-files">
+        <input id="newAlbumFiles" type="file" accept="image/*" multiple />
+        <span id="newAlbumFileLabel">Elegí fotos. Podés sumar más después con + Fotos.</span>
+      </label>
+      <button type="submit" class="primary" id="btnCreateAlbum">Crear álbum</button>
+    </form>
+  </div>
+
+  <script src="themes.js?v=22"></script>
+  <script src="app.js?v=24"></script>
+</body>
+</html>

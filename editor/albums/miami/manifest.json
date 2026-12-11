@@ -1,0 +1,621 @@
+{
+  "id": "miami",
+  "title": "Miami",
+  "format": "20x30-horizontal",
+  "widthMm": 300,
+  "heightMm": 200,
+  "photos": [
+    {
+      "id": "p000",
+      "file": "albums/miami/images/p000.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p001",
+      "file": "albums/miami/images/p001.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p002",
+      "file": "albums/miami/images/p002.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p003",
+      "file": "albums/miami/images/p003.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p004",
+      "file": "albums/miami/images/p004.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p005",
+      "file": "albums/miami/images/p005.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p006",
+      "file": "albums/miami/images/p006.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p007",
+      "file": "albums/miami/images/p007.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p008",
+      "file": "albums/miami/images/p008.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p009",
+      "file": "albums/miami/images/p009.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p010",
+      "file": "albums/miami/images/p010.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p011",
+      "file": "albums/miami/images/p011.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p012",
+      "file": "albums/miami/images/p012.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p013",
+      "file": "albums/miami/images/p013.jpg",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "id": "p014",
+      "file": "albums/miami/images/p014.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p015",
+      "file": "albums/miami/images/p015.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p016",
+      "file": "albums/miami/images/p016.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p017",
+      "file": "albums/miami/images/p017.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p018",
+      "file": "albums/miami/images/p018.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p019",
+      "file": "albums/miami/images/p019.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p020",
+      "file": "albums/miami/images/p020.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p021",
+      "file": "albums/miami/images/p021.jpg",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "id": "p022",
+      "file": "albums/miami/images/p022.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p023",
+      "file": "albums/miami/images/p023.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p024",
+      "file": "albums/miami/images/p024.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p025",
+      "file": "albums/miami/images/p025.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p026",
+      "file": "albums/miami/images/p026.jpg",
+      "w": 480,
+      "h": 360
+    },
+    {
+      "id": "p027",
+      "file": "albums/miami/images/p027.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p028",
+      "file": "albums/miami/images/p028.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p029",
+      "file": "albums/miami/images/p029.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p030",
+      "file": "albums/miami/images/p030.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p031",
+      "file": "albums/miami/images/p031.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p032",
+      "file": "albums/miami/images/p032.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p033",
+      "file": "albums/miami/images/p033.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p034",
+      "file": "albums/miami/images/p034.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p035",
+      "file": "albums/miami/images/p035.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p036",
+      "file": "albums/miami/images/p036.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p037",
+      "file": "albums/miami/images/p037.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p038",
+      "file": "albums/miami/images/p038.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p039",
+      "file": "albums/miami/images/p039.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p040",
+      "file": "albums/miami/images/p040.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p041",
+      "file": "albums/miami/images/p041.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p042",
+      "file": "albums/miami/images/p042.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p043",
+      "file": "albums/miami/images/p043.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p044",
+      "file": "albums/miami/images/p044.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p045",
+      "file": "albums/miami/images/p045.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p046",
+      "file": "albums/miami/images/p046.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p047",
+      "file": "albums/miami/images/p047.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p048",
+      "file": "albums/miami/images/p048.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p049",
+      "file": "albums/miami/images/p049.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p050",
+      "file": "albums/miami/images/p050.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p051",
+      "file": "albums/miami/images/p051.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p052",
+      "file": "albums/miami/images/p052.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p053",
+      "file": "albums/miami/images/p053.jpg",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "id": "p054",
+      "file": "albums/miami/images/p054.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p055",
+      "file": "albums/miami/images/p055.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p056",
+      "file": "albums/miami/images/p056.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p057",
+      "file": "albums/miami/images/p057.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p058",
+      "file": "albums/miami/images/p058.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p059",
+      "file": "albums/miami/images/p059.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p060",
+      "file": "albums/miami/images/p060.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p061",
+      "file": "albums/miami/images/p061.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p062",
+      "file": "albums/miami/images/p062.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p063",
+      "file": "albums/miami/images/p063.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p064",
+      "file": "albums/miami/images/p064.jpg",
+      "w": 360,
+      "h": 640
+    }
+  ],
+  "cover": {
+    "title": "Miami",
+    "subtitle": "",
+    "source": "album",
+    "photoId": "p053",
+    "eyebrow": "VIAJE"
+  },
+  "back": {
+    "title": "Miami",
+    "subtitle": "",
+    "source": "none",
+    "photoId": ""
+  },
+  "pages": [
+    {
+      "type": "single",
+      "photos": [
+        "p000"
+      ]
+    },
+    {
+      "type": "diptych",
+      "photos": [
+        "p001",
+        "p002"
+      ]
+    },
+    {
+      "type": "mag_left",
+      "photos": [
+        "p003",
+        "p004",
+        "p005"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p006"
+      ]
+    },
+    {
+      "type": "triptych",
+      "photos": [
+        "p007",
+        "p008",
+        "p009"
+      ]
+    },
+    {
+      "type": "duo_right",
+      "photos": [
+        "p010",
+        "p011"
+      ]
+    },
+    {
+      "type": "pano_pair",
+      "photos": [
+        "p012",
+        "p013",
+        "p014"
+      ]
+    },
+    {
+      "type": "mag_right",
+      "photos": [
+        "p015",
+        "p016",
+        "p017"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p018"
+      ]
+    },
+    {
+      "type": "mosaic4",
+      "photos": [
+        "p019",
+        "p020",
+        "p021",
+        "p022"
+      ]
+    },
+    {
+      "type": "duo_left",
+      "photos": [
+        "p023",
+        "p024"
+      ]
+    },
+    {
+      "type": "pair_pano",
+      "photos": [
+        "p025",
+        "p026",
+        "p027"
+      ]
+    },
+    {
+      "type": "diptych",
+      "photos": [
+        "p028",
+        "p029"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p030"
+      ]
+    },
+    {
+      "type": "grid4",
+      "photos": [
+        "p031",
+        "p032",
+        "p033",
+        "p034"
+      ]
+    },
+    {
+      "type": "mag_left",
+      "photos": [
+        "p035",
+        "p036",
+        "p037"
+      ]
+    },
+    {
+      "type": "duo_right",
+      "photos": [
+        "p038",
+        "p039"
+      ]
+    },
+    {
+      "type": "triptych",
+      "photos": [
+        "p040",
+        "p041",
+        "p042"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p043"
+      ]
+    },
+    {
+      "type": "diptych",
+      "photos": [
+        "p044",
+        "p045"
+      ]
+    },
+    {
+      "type": "mag_left",
+      "photos": [
+        "p046",
+        "p047",
+        "p048"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p049"
+      ]
+    },
+    {
+      "type": "triptych",
+      "photos": [
+        "p050",
+        "p051",
+        "p052"
+      ]
+    },
+    {
+      "type": "duo_right",
+      "photos": [
+        "p053",
+        "p054"
+      ]
+    },
+    {
+      "type": "pano_pair",
+      "photos": [
+        "p055",
+        "p056",
+        "p057"
+      ]
+    },
+    {
+      "type": "mag_right",
+      "photos": [
+        "p058",
+        "p059",
+        "p060"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p061"
+      ]
+    },
+    {
+      "type": "mag_left",
+      "photos": [
+        "p062",
+        "p063",
+        "p064"
+      ]
+    }
+  ],
+  "layoutVersion": 5,
+  "themeId": "salty"
+}

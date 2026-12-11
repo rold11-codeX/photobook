@@ -1,0 +1,978 @@
+{
+  "id": "francia",
+  "title": "Francia",
+  "format": "20x30-horizontal",
+  "widthMm": 300,
+  "heightMm": 200,
+  "photos": [
+    {
+      "id": "p000",
+      "file": "albums/francia/images/p000.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p001",
+      "file": "albums/francia/images/p001.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p002",
+      "file": "albums/francia/images/p002.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p003",
+      "file": "albums/francia/images/p003.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p004",
+      "file": "albums/francia/images/p004.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p005",
+      "file": "albums/francia/images/p005.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p006",
+      "file": "albums/francia/images/p006.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p007",
+      "file": "albums/francia/images/p007.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p008",
+      "file": "albums/francia/images/p008.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p009",
+      "file": "albums/francia/images/p009.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p010",
+      "file": "albums/francia/images/p010.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p011",
+      "file": "albums/francia/images/p011.jpg",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "id": "p012",
+      "file": "albums/francia/images/p012.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p013",
+      "file": "albums/francia/images/p013.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p014",
+      "file": "albums/francia/images/p014.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p015",
+      "file": "albums/francia/images/p015.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p016",
+      "file": "albums/francia/images/p016.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p017",
+      "file": "albums/francia/images/p017.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p018",
+      "file": "albums/francia/images/p018.jpg",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "id": "p019",
+      "file": "albums/francia/images/p019.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p020",
+      "file": "albums/francia/images/p020.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p021",
+      "file": "albums/francia/images/p021.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p022",
+      "file": "albums/francia/images/p022.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p023",
+      "file": "albums/francia/images/p023.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p024",
+      "file": "albums/francia/images/p024.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p025",
+      "file": "albums/francia/images/p025.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p026",
+      "file": "albums/francia/images/p026.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p027",
+      "file": "albums/francia/images/p027.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p028",
+      "file": "albums/francia/images/p028.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p029",
+      "file": "albums/francia/images/p029.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p030",
+      "file": "albums/francia/images/p030.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p031",
+      "file": "albums/francia/images/p031.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p032",
+      "file": "albums/francia/images/p032.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p033",
+      "file": "albums/francia/images/p033.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p034",
+      "file": "albums/francia/images/p034.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p035",
+      "file": "albums/francia/images/p035.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p036",
+      "file": "albums/francia/images/p036.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p037",
+      "file": "albums/francia/images/p037.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p038",
+      "file": "albums/francia/images/p038.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p039",
+      "file": "albums/francia/images/p039.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p040",
+      "file": "albums/francia/images/p040.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p041",
+      "file": "albums/francia/images/p041.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p042",
+      "file": "albums/francia/images/p042.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p043",
+      "file": "albums/francia/images/p043.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p044",
+      "file": "albums/francia/images/p044.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p045",
+      "file": "albums/francia/images/p045.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p046",
+      "file": "albums/francia/images/p046.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p047",
+      "file": "albums/francia/images/p047.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p048",
+      "file": "albums/francia/images/p048.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p049",
+      "file": "albums/francia/images/p049.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p050",
+      "file": "albums/francia/images/p050.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p051",
+      "file": "albums/francia/images/p051.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p052",
+      "file": "albums/francia/images/p052.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p053",
+      "file": "albums/francia/images/p053.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p054",
+      "file": "albums/francia/images/p054.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p055",
+      "file": "albums/francia/images/p055.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p056",
+      "file": "albums/francia/images/p056.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p057",
+      "file": "albums/francia/images/p057.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p058",
+      "file": "albums/francia/images/p058.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p059",
+      "file": "albums/francia/images/p059.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p060",
+      "file": "albums/francia/images/p060.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p061",
+      "file": "albums/francia/images/p061.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p062",
+      "file": "albums/francia/images/p062.jpg",
+      "w": 480,
+      "h": 360
+    },
+    {
+      "id": "p063",
+      "file": "albums/francia/images/p063.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p064",
+      "file": "albums/francia/images/p064.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p065",
+      "file": "albums/francia/images/p065.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p066",
+      "file": "albums/francia/images/p066.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p067",
+      "file": "albums/francia/images/p067.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p068",
+      "file": "albums/francia/images/p068.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p069",
+      "file": "albums/francia/images/p069.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p070",
+      "file": "albums/francia/images/p070.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p071",
+      "file": "albums/francia/images/p071.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p072",
+      "file": "albums/francia/images/p072.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p073",
+      "file": "albums/francia/images/p073.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p074",
+      "file": "albums/francia/images/p074.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p075",
+      "file": "albums/francia/images/p075.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p076",
+      "file": "albums/francia/images/p076.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p077",
+      "file": "albums/francia/images/p077.jpg",
+      "w": 360,
+      "h": 640
+    },
+    {
+      "id": "p078",
+      "file": "albums/francia/images/p078.jpg",
+      "w": 360,
+      "h": 640
+    },
+    {
+      "id": "p079",
+      "file": "albums/francia/images/p079.jpg",
+      "w": 360,
+      "h": 640
+    },
+    {
+      "id": "p080",
+      "file": "albums/francia/images/p080.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p081",
+      "file": "albums/francia/images/p081.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p082",
+      "file": "albums/francia/images/p082.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p083",
+      "file": "albums/francia/images/p083.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p084",
+      "file": "albums/francia/images/p084.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p085",
+      "file": "albums/francia/images/p085.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p086",
+      "file": "albums/francia/images/p086.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p087",
+      "file": "albums/francia/images/p087.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p088",
+      "file": "albums/francia/images/p088.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p089",
+      "file": "albums/francia/images/p089.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p090",
+      "file": "albums/francia/images/p090.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p091",
+      "file": "albums/francia/images/p091.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p092",
+      "file": "albums/francia/images/p092.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p093",
+      "file": "albums/francia/images/p093.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p094",
+      "file": "albums/francia/images/p094.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p095",
+      "file": "albums/francia/images/p095.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p096",
+      "file": "albums/francia/images/p096.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p097",
+      "file": "albums/francia/images/p097.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p098",
+      "file": "albums/francia/images/p098.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p099",
+      "file": "albums/francia/images/p099.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p100",
+      "file": "albums/francia/images/p100.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p101",
+      "file": "albums/francia/images/p101.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p102",
+      "file": "albums/francia/images/p102.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p103",
+      "file": "albums/francia/images/p103.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p104",
+      "file": "albums/francia/images/p104.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p105",
+      "file": "albums/francia/images/p105.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p106",
+      "file": "albums/francia/images/p106.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p107",
+      "file": "albums/francia/images/p107.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p108",
+      "file": "albums/francia/images/p108.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p109",
+      "file": "albums/francia/images/p109.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p110",
+      "file": "albums/francia/images/p110.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p111",
+      "file": "albums/francia/images/p111.jpg",
+      "w": 360,
+      "h": 480
+    },
+    {
+      "id": "p112",
+      "file": "albums/francia/images/p112.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p113",
+      "file": "albums/francia/images/p113.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p114",
+      "file": "albums/francia/images/p114.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p115",
+      "file": "albums/francia/images/p115.jpg",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "id": "p116",
+      "file": "albums/francia/images/p116.jpg",
+      "w": 360,
+      "h": 640
+    }
+  ],
+  "cover": {
+    "title": "Francia",
+    "subtitle": "",
+    "source": "album",
+    "photoId": "p011",
+    "eyebrow": "VIAJE"
+  },
+  "back": {
+    "title": "Francia",
+    "subtitle": "",
+    "source": "none",
+    "photoId": ""
+  },
+  "pages": [
+    {
+      "type": "single",
+      "photos": [
+        "p000"
+      ]
+    },
+    {
+      "type": "diptych",
+      "photos": [
+        "p001",
+        "p002"
+      ]
+    },
+    {
+      "type": "mag_left",
+      "photos": [
+        "p003",
+        "p004",
+        "p005"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p006"
+      ]
+    },
+    {
+      "type": "triptych",
+      "photos": [
+        "p007",
+        "p008",
+        "p009"
+      ]
+    },
+    {
+      "type": "duo_right",
+      "photos": [
+        "p010",
+        "p011"
+      ]
+    },
+    {
+      "type": "pano_pair",
+      "photos": [
+        "p012",
+        "p013",
+        "p014"
+      ]
+    },
+    {
+      "type": "mag_right",
+      "photos": [
+        "p015",
+        "p016",
+        "p017"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p018"
+      ]
+    },
+    {
+      "type": "mosaic4",
+      "photos": [
+        "p019",
+        "p020",
+        "p021",
+        "p022"
+      ]
+    },
+    {
+      "type": "duo_left",
+      "photos": [
+        "p023",
+        "p024"
+      ]
+    },
+    {
+      "type": "pair_pano",
+      "photos": [
+        "p025",
+        "p026",
+        "p027"
+      ]
+    },
+    {
+      "type": "diptych",
+      "photos": [
+        "p028",
+        "p029"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p030"
+      ]
+    },
+    {
+      "type": "grid4",
+      "photos": [
+        "p031",
+        "p032",
+        "p033",
+        "p034"
+      ]
+    },
+    {
+      "type": "mag_left",
+      "photos": [
+        "p035",
+        "p036",
+        "p037"
+      ]
+    },
+    {
+      "type": "duo_right",
+      "photos": [
+        "p038",
+        "p039"
+      ]
+    },
+    {
+      "type": "triptych",
+      "photos": [
+        "p040",
+        "p041",
+        "p042"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p043"
+      ]
+    },
+    {
+      "type": "diptych",
+      "photos": [
+        "p044",
+        "p045"
+      ]
+    },
+    {
+      "type": "mag_left",
+      "photos": [
+        "p046",
+        "p047",
+        "p048"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p049"
+      ]
+    },
+    {
+      "type": "triptych",
+      "photos": [
+        "p050",
+        "p051",
+        "p052"
+      ]
+    },
+    {
+      "type": "duo_right",
+      "photos": [
+        "p053",
+        "p054"
+      ]
+    },
+    {
+      "type": "pano_pair",
+      "photos": [
+        "p055",
+        "p056",
+        "p057"
+      ]
+    },
+    {
+      "type": "mag_right",
+      "photos": [
+        "p058",
+        "p059",
+        "p060"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p061"
+      ]
+    },
+    {
+      "type": "mosaic4",
+      "photos": [
+        "p062",
+        "p063",
+        "p064",
+        "p065"
+      ]
+    },
+    {
+      "type": "duo_left",
+      "photos": [
+        "p066",
+        "p067"
+      ]
+    },
+    {
+      "type": "pair_pano",
+      "photos": [
+        "p068",
+        "p069",
+        "p070"
+      ]
+    },
+    {
+      "type": "diptych",
+      "photos": [
+        "p071",
+        "p072"
+      ]
+    },
+    {
+      "type": "single",
+      "photos": [
+        "p073"
+      ]
+    },
+    {
+      "type": "grid4",
+      "photos": [
+        "p074",
+        "p075",
+        "p076",
+        "p077"
+      ]
+    },
+    {
+      "type": "diptych",
+      "photos": [
+        "p078",
+        "p079"
+      ]
+    }
+  ],
+  "layoutVersion": 5,
+  "themeId": "eiffel"
+}
