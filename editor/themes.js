@@ -14,7 +14,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "palm-trees",
-    name: "Palm Trees",
+    name: "Palmeras",
     source: "Papira",
     hint: "Tropical · palmeras",
     bg: "#d8efe4",
@@ -26,7 +26,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "golden-sun",
-    name: "Golden Sun",
+    name: "Sol dorado",
     source: "Papira",
     hint: "Sol cálido · ocre",
     bg: "#f3d9a4",
@@ -38,7 +38,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "lemonade",
-    name: "Lemonade",
+    name: "Limonada",
     source: "Papira",
     hint: "Cítrico · verano",
     bg: "#f7e8a0",
@@ -50,7 +50,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "tile",
-    name: "Tile",
+    name: "Azulejos",
     source: "Papira",
     hint: "Azulejos mediterráneos",
     bg: "#d7e8f5",
@@ -62,7 +62,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "hibiscus",
-    name: "Hibiscus",
+    name: "Hibisco",
     source: "Papira",
     hint: "Coral · floral",
     bg: "#f8d5d0",
@@ -74,7 +74,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "salty",
-    name: "Salty",
+    name: "Costa",
     source: "Papira",
     hint: "Costa · azul salado",
     bg: "#cfe8ef",
@@ -86,7 +86,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "reef",
-    name: "Reef",
+    name: "Arrecife",
     source: "Papira",
     hint: "Arrecife · teal profundo",
     bg: "#b8e0d8",
@@ -110,7 +110,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "fronds",
-    name: "Fronds",
+    name: "Hojas",
     source: "Papira",
     hint: "Botánico · hojas",
     bg: "#dde9d4",
@@ -146,7 +146,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "world",
-    name: "World",
+    name: "Mundo",
     source: "Papira",
     hint: "Mapa · aventura",
     bg: "#efe6d6",
@@ -158,9 +158,9 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "city-pop",
-    name: "City Pop",
+    name: "Ciudad",
     source: "PicBee",
-    hint: "Destino pastel · tipografía bold",
+    hint: "Ciudad en pastel",
     bg: "#f3e8ff",
     ink: "#3b0764",
     accent: "#c026d3",
@@ -170,9 +170,9 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "postcard",
-    name: "Postcard Stack",
+    name: "Postales",
     source: "PicBee",
-    hint: "Travelogue magazine · serif",
+    hint: "Revista de viaje",
     bg: "#efe6d8",
     ink: "#292524",
     accent: "#9a3412",
@@ -182,7 +182,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "modern-minimal",
-    name: "Modern Minimal",
+    name: "Minimal",
     source: "PicBee",
     hint: "Una foto · tipografía limpia",
     bg: "#f5f5f4",
@@ -222,7 +222,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "boarding-pass",
-    name: "Boarding Pass",
+    name: "Embarque",
     source: "Scrapbook",
     group: "scrapbook",
     hint: "Ticket de embarque pegado",
@@ -278,7 +278,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "doodle-diary",
-    name: "Diario doodle",
+    name: "Diario",
     source: "Scrapbook",
     group: "scrapbook",
     hint: "Estrellas, flechas y notas",
@@ -292,7 +292,7 @@ window.TRAVEL_THEMES = [
   },
   {
     id: "admit-one",
-    name: "Admit One",
+    name: "Entrada",
     source: "Scrapbook",
     group: "scrapbook",
     hint: "Ticket de museo rasgado",

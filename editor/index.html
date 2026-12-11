@@ -7,14 +7,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@400;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=23" />
+  <link rel="stylesheet" href="styles.css?v=27" />
 </head>
 <body>
   <div class="app">
     <aside class="sidebar no-print" id="sidebar">
       <div class="sidebar-head">
-        <strong>Álbumes</strong>
-        <span>Ciudades / carpetas</span>
+        <strong>Viajes</strong>
+        <span>Elegí uno o creá otro</span>
         <button type="button" id="btnNewAlbum" class="album-add">+ Álbum</button>
       </div>
       <nav id="albumList" class="album-list" aria-label="Índice de álbumes"></nav>
@@ -24,17 +24,23 @@
       <header class="toolbar no-print">
         <div class="brand">
           <strong id="albumTitle">Álbum</strong>
-          <span>20×30 horizontal · autoguardado</span>
+          <span id="saveState">Se guarda solo</span>
         </div>
         <div class="actions">
-          <button type="button" id="btnTheme">Plantilla</button>
-          <button type="button" id="btnAddPage">+ Página</button>
-          <button type="button" id="btnDeletePage">Borrar página</button>
-          <button type="button" id="btnAddPhotos">+ Fotos</button>
-          <button type="button" id="btnSwapMode">Intercambiar</button>
-          <button type="button" id="btnResetPage">Reset página</button>
-          <button type="button" id="btnResetAll">Reset álbum</button>
-          <button type="button" id="btnSave" class="primary">Guardar</button>
+          <div class="action-group" aria-label="Armar el álbum">
+            <button type="button" id="btnTheme">Plantilla</button>
+            <button type="button" id="btnAddPage">+ Página</button>
+            <button type="button" id="btnAddPhotos">+ Fotos</button>
+          </div>
+          <div class="action-group" aria-label="Ajustar fotos">
+            <button type="button" id="btnSwapMode" title="Tocá dos fotos para intercambiarlas">Intercambiar</button>
+            <button type="button" id="btnResetPage" title="Vuelve al centro la foto de la página que estás viendo">Centrar</button>
+          </div>
+          <div class="action-group" aria-label="Quitar">
+            <button type="button" id="btnDeletePage" class="danger" title="Borra la página de fotos que estás viendo. La portada no se borra.">Borrar página</button>
+            <button type="button" id="btnResetAll" class="danger" title="Descarta tus cambios y vuelve al álbum original">Restaurar</button>
+          </div>
+          <button type="button" id="btnSave" class="quiet" title="Ya se guarda solo. Tocá si querés confirmarlo.">Guardar</button>
           <button type="button" id="btnPrint" class="accent">Imprimir / PDF</button>
         </div>
       </header>
@@ -47,8 +53,8 @@
       <main id="book" class="book" aria-label="Álbum 20x30"></main>
 
       <p class="hint no-print">
-        <b>+ Álbum</b> crea un viaje nuevo · <b>Plantilla</b> elige el estilo ·
-        <b>+ Fotos</b> suma al pool · portada con etiqueta, título y color.
+        Arrastrá una foto para moverla, la rueda la acerca y un doble clic la centra.
+        <b>+ Página</b> se agrega donde estás mirando. La portada no se borra.
       </p>
     </div>
   </div>
@@ -124,13 +130,13 @@
       </label>
       <label class="new-album-files">
         <input id="newAlbumFiles" type="file" accept="image/*" multiple />
-        <span id="newAlbumFileLabel">Elegí fotos. Podés sumar más después con + Fotos.</span>
+        <span id="newAlbumFileLabel">Elegir fotos del viaje</span>
       </label>
       <button type="submit" class="primary" id="btnCreateAlbum">Crear álbum</button>
     </form>
   </div>
 
-  <script src="themes.js?v=22"></script>
-  <script src="app.js?v=24"></script>
+  <script src="themes.js?v=25"></script>
+  <script src="app.js?v=27"></script>
 </body>
 </html>

@@ -84,9 +84,14 @@
     };
   }
 
+  let motifSeq = 0;
   function motifSvg(kind, ink, accent) {
     const scrap = window.SCRAP_MOTIFS && window.SCRAP_MOTIFS[kind];
-    if (typeof scrap === "function") return scrap(ink || "#2c2a28", accent || "#1f6f78");
+    if (typeof scrap === "function") {
+      const raw = scrap(ink || "#2c2a28", accent || "#1f6f78");
+      const uid = `motif${++motifSeq}`;
+      return raw.replaceAll("scrapWashiDots", uid);
+    }
     const c = ink || "#2c2a28";
     const map = {
       palms: `<svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g fill="none" stroke="${c}" stroke-width="2.2" opacity="0.55"><path d="M40 110 C40 70 18 48 18 30"/><path d="M40 55 C20 50 8 35 10 18"/><path d="M40 55 C55 40 70 28 78 14"/><path d="M40 70 C58 62 78 58 95 48"/><path d="M150 110 C150 72 172 50 178 28"/><path d="M150 58 C168 52 186 38 188 18"/><path d="M150 58 C132 44 118 30 110 14"/><path d="M150 72 C128 66 108 60 90 52"/></g></svg>`,
@@ -194,8 +199,15 @@
   }
 
   let saveTimer = null;
+  function setSaveState(text, isError) {
+    const el = document.getElementById("saveState");
+    if (!el) return;
+    el.textContent = text;
+    el.classList.toggle("is-error", !!isError);
+  }
   function scheduleSave(silent) {
     clearTimeout(saveTimer);
+    setSaveState("Guardando…");
     saveTimer = setTimeout(() => save(!!silent), 350);
   }
 
@@ -586,10 +598,12 @@
           extraPhotos: extraPhotosMeta(),
         })
       );
+      setSaveState("Guardado");
       if (!silent) toast("Álbum guardado");
       return true;
     } catch (err) {
       console.error(err);
+      setSaveState("No se pudo guardar", true);
       toast("No se pudo guardar (memoria del navegador llena)");
       return false;
     }
@@ -664,6 +678,7 @@
   function bindPanZoom(slot, key) {
     const img = slot.querySelector("img");
     if (!img) return;
+    slot.title = "Arrastrá para mover · rueda para acercar · doble clic centra";
     slot.dataset.fit = slotFitMode(slot);
     transforms[key] = clampTransform(transforms[key] || defaultTransform());
 
@@ -947,13 +962,36 @@
     updateMultiConfirmUi();
   }
 
-  function visibleContentPageIndex() {
-    const visible = [...document.querySelectorAll(".page[data-page]")].find((p) => {
-      const r = p.getBoundingClientRect();
-      return r.top < window.innerHeight * 0.55 && r.bottom > 120;
+  function focusedSurface() {
+    const nodes = [...document.querySelectorAll(".page")];
+    let best = null;
+    let bestArea = 0;
+    nodes.forEach((el) => {
+      const r = el.getBoundingClientRect();
+      const top = Math.max(r.top, 72);
+      const bottom = Math.min(r.bottom, window.innerHeight);
+      const area = Math.max(0, bottom - top);
+      if (area > bestArea) {
+        best = el;
+        bestArea = area;
+      }
     });
-    if (!visible) return pages.length ? pages.length - 1 : -1;
-    return Number(visible.dataset.page);
+    if (!best || bestArea < 60) return { kind: "none" };
+    if (best.classList.contains("cover-page")) return { kind: "cover" };
+    if (best.classList.contains("back-page")) return { kind: "back" };
+    return { kind: "content", index: Number(best.dataset.page) };
+  }
+
+  function visibleContentPageIndex() {
+    const focus = focusedSurface();
+    return focus.kind === "content" ? focus.index : -1;
+  }
+
+  function insertAnchor() {
+    const focus = focusedSurface();
+    if (focus.kind === "content") return focus.index + 1;
+    if (focus.kind === "back") return pages.length;
+    return 0;
   }
 
   function shiftContentTransformKeys(fromIndex, delta) {
@@ -998,7 +1036,7 @@
       toast("El álbum necesita al menos una página interior");
       return;
     }
-    if (!confirm(`¿Borrar la página ${pageIndex + 2}?`)) return;
+    if (!confirm(`¿Borrar la página ${pageIndex + 2} de ${totalPageCount()}? Las fotos siguen en el álbum.`)) return;
     pages.splice(pageIndex, 1);
     shiftContentTransformKeys(pageIndex, -1);
     renderBook();
@@ -1007,19 +1045,23 @@
   }
 
   function deleteVisiblePage() {
-    const idx = visibleContentPageIndex();
-    if (idx < 0) {
-      toast("Scrolleá a una página interior para borrarla");
+    const focus = focusedSurface();
+    if (focus.kind !== "content") {
+      toast(
+        focus.kind === "back"
+          ? "La contraportada no se borra. Bajá a una página de fotos."
+          : "La portada no se borra. Bajá a una página de fotos."
+      );
       return;
     }
-    deleteContentPage(idx);
+    deleteContentPage(focus.index);
   }
 
   function openComposer(insertAt) {
     const root = document.getElementById("composer");
     const grid = document.getElementById("composerLayouts");
     if (!root || !grid) return;
-    const at = insertAt ?? (visibleContentPageIndex() + 1);
+    const at = insertAt ?? insertAnchor();
     grid.innerHTML = "";
     PAGE_LAYOUT_OPTIONS.forEach((opt) => {
       const btn = document.createElement("button");
@@ -1226,7 +1268,7 @@
       makeImageSlotFromSrc(
         src,
         coverKey(),
-        "Elegí una plantilla aesthetic o importá una foto de portada"
+        "Elegí una plantilla o una foto para la portada"
       )
     );
     page.appendChild(stage);
@@ -1474,6 +1516,7 @@
     });
     const delBtn = document.createElement("button");
     delBtn.type = "button";
+    delBtn.className = "danger";
     delBtn.textContent = "Borrar";
     delBtn.title = "Borrar esta página";
     delBtn.addEventListener("click", (e) => {
@@ -1600,38 +1643,31 @@
   }
 
   function resetPage() {
-    const coverEl = document.querySelector(".cover-page");
-    const backEl = document.querySelector(".back-page");
-    const coverRect = coverEl?.getBoundingClientRect();
-    if (coverRect && coverRect.top < window.innerHeight * 0.55 && coverRect.bottom > 120) {
-      transforms[coverKey()] = defaultTransform();
-      refreshSpecialSlot("cover");
-      toast("Portada recentrada");
-      return;
-    }
-    const backRect = backEl?.getBoundingClientRect();
-    if (backRect && backRect.top < window.innerHeight * 0.55 && backRect.bottom > 120) {
+    const focus = focusedSurface();
+    if (focus.kind === "back") {
       transforms[backKey()] = defaultTransform();
       refreshSpecialSlot("back");
-      toast("Contraportada recentrada");
+      save(true);
+      toast("Contraportada centrada");
       return;
     }
-
-    const visible = [...document.querySelectorAll(".page[data-page]")].find((p) => {
-      const r = p.getBoundingClientRect();
-      return r.top < window.innerHeight * 0.55 && r.bottom > 120;
+    if (focus.kind !== "content") {
+      transforms[coverKey()] = defaultTransform();
+      refreshSpecialSlot("cover");
+      save(true);
+      toast("Portada centrada");
+      return;
+    }
+    pages[focus.index].photos.forEach((_, slotIndex) => {
+      transforms[slotKey(focus.index, slotIndex)] = defaultTransform();
+      refreshContentSlot(focus.index, slotIndex);
     });
-    if (!visible) return;
-    const pageIndex = Number(visible.dataset.page);
-    pages[pageIndex].photos.forEach((_, slotIndex) => {
-      transforms[slotKey(pageIndex, slotIndex)] = defaultTransform();
-      refreshContentSlot(pageIndex, slotIndex);
-    });
-    toast(`Página ${pageIndex + 1} reseteada`);
+    save(true);
+    toast("Página centrada");
   }
 
   async function resetAll() {
-    if (!confirm(`¿Resetear el álbum "${manifest.title}" (portada, fotos y contraportada)?`)) return;
+    if (!confirm(`¿Restaurar “${manifest.title}”? Se descartan portada, páginas y fotos que hayas cambiado.`)) return;
     localStorage.removeItem(storageKey(currentAlbumId));
     await clearExtraPhotos(currentAlbumId);
     // Reload base manifest so imported extras disappear from pool
@@ -1653,7 +1689,7 @@
     await deleteImportBlob(currentAlbumId, "back").catch(() => {});
     setSwapMode(false);
     renderBook();
-    toast("Álbum reseteado");
+    toast("Álbum restaurado");
   }
 
   async function handlePoolImport(fileList) {
@@ -1681,8 +1717,8 @@
       }
     }
     save(true);
-    toast(added === 1 ? "1 foto agregada al pool" : `${added} fotos agregadas al pool`);
-    openComposer(visibleContentPageIndex() + 1);
+    toast(added === 1 ? "1 foto agregada" : `${added} fotos agregadas`);
+    openComposer(insertAnchor());
   }
 
   function refreshSpecialSlot(kind) {
@@ -1859,7 +1895,7 @@
     const files = document.getElementById("newAlbumFiles");
     const label = document.getElementById("newAlbumFileLabel");
     if (files) files.value = "";
-    if (label) label.textContent = "Elegí fotos. Podés sumar más después con + Fotos.";
+    if (label) label.textContent = "Elegir fotos del viaje";
     if (root) root.hidden = false;
     title?.focus();
   }
@@ -1973,7 +2009,7 @@
     document.getElementById("btnResetPage")?.addEventListener("click", resetPage);
     document.getElementById("btnResetAll")?.addEventListener("click", resetAll);
     document.getElementById("btnAddPage")?.addEventListener("click", () => {
-      openComposer(visibleContentPageIndex() + 1);
+      openComposer(insertAnchor());
     });
     document.getElementById("btnTheme")?.addEventListener("click", openThemeGallery);
     document.getElementById("btnCloseTheme")?.addEventListener("click", closeThemeGallery);
@@ -2026,7 +2062,7 @@
       if (!label) return;
       label.textContent = count
         ? `${count} ${count === 1 ? "foto lista" : "fotos listas"}`
-        : "Elegí fotos. Podés sumar más después con + Fotos.";
+        : "Elegir fotos del viaje";
     });
     document.getElementById("newAlbumForm")?.addEventListener("submit", async (e) => {
       e.preventDefault();
